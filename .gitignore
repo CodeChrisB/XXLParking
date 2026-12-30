@@ -1,0 +1,14 @@
+# build output (regenerate: tools/make_signs.py, plugin/build.cmd)
+build/*
+!build/photos/
+build/photos/*
+!build/photos/pg_photo_*.png
+*.asi
+*.exe
+*.obj
+*.lib
+*.exp
+__pycache__/
+# save backups and scratch
+tools/*backup*.json
+tools/photo_preview.jpg
